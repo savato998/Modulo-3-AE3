@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+.cuerpo__card {
+  margin-right: 5%;
+  text-align: center;
+  padding: 20px 25px;
+  min-height: 50px;
+  min-width: 50px;
+  border: 1px solid rgb(90, 90, 90);
+}
+.cuerpo__card__titulo {
+  margin-bottom: 10px;
+}
+.cuerpo__card__descripcion {
+  margin-bottom: 10px;
+}
+.cuerpo__card__precio {
+  margin-bottom: 10px;
+}
+.cuerpo__card__boton {
+  padding: 5px 7px;
+  border-style: none;
+  border-radius: 8px;
+}
+.cuerpo__card__boton--bg {
+  background-color: rgb(75, 216, 75);
+}
+
+.cuerpo__carrusel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  min-width: 90%;
+  height: 100px;
+  border: 1px solid rgb(90, 90, 90);
+}
+
+.cuerpo__carrusel__item {
+  flex: 0 0 100%;
+  width: 100%;
+  scroll-snap-align: center;
+  justify-content: center;
+}
+.cuerpo__carrusel__item--bg1 {
+  background-color: gray;
+}
+.cuerpo__carrusel__item--bg2 {
+  background-color: blue;
+}
+.cuerpo__carrusel__item--bg3 {
+  background-color: green;
+}
+
+.navbar {
+  width: 100%;
+  height: 50px;
+  padding-top: 15px;
+  position: sticky;
+  top: 0;
+}
+.navbar--bg-color {
+  background-color: lightblue;
+}
+.navbar__item {
+  margin: 12%;
+}
+.navbar__item--color {
+  color: black;
+}
+
+.cuerpo {
+  display: flex;
+  flex-direction: column;
+}
+.cuerpo--bg {
+  background-color: lightcyan;
+}
+
+.cuerpo__titulo {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 500;
+  margin: 10px 0;
+}
+
+.footer {
+  bottom: 0;
+  min-height: 40px;
+  padding-top: 10px;
+  text-align: center;
+}
+.footer--bg {
+  background-color: rgb(136, 136, 136);
+}
+.footer__text {
+  font-size: 0.95rem;
+}
+.footer__text--secondary {
+  color: aliceblue;
+}
+
+.header {
+  padding-top: 50px;
+  padding-bottom: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.header__title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+.header__subtitle {
+  font-weight: normal;
+}
+.header--bg {
+  background-color: lightgreen;
+  background-image: url("https://placehold.co/675x103");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.cuerpo__productos {
+  border: solid 1px black;
+  display: flex;
+  padding: 20px 25%;
+  min-height: 50vh;
+  min-width: 960px;
+}/*# sourceMappingURL=main.css.map */

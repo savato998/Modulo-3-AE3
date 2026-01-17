@@ -1,0 +1,26 @@
+.header{
+
+    padding-top: 50px;
+    padding-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+    &__title{
+        font-size: 3rem;
+        margin-bottom: 20px;
+    }
+
+    &__subtitle{
+        font-weight: normal;
+    }
+
+    &--bg{
+        background-color: lightgreen;
+        background-image: url("https://placehold.co/675x103");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+    }
+}
